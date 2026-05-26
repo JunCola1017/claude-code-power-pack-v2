@@ -1,6 +1,7 @@
-# claude-code-hooks
+# claude-code-power-pack-v2
 
-副業開発の「承認ダイアログで集中が切れる」問題を解決する、Claude Code 用 hooks 集。
+[claude-code-power-pack](https://github.com/JunCola1017/claude-code-power-pack)（v1：11個のスラッシュコマンド集）の続編。
+副業開発の「承認ダイアログで集中が切れる」問題を解決する、Claude Code 用 hooks 集です。
 
 5分でインストールでき、6種類の hook で1日の承認ボタン操作を体感8割削減します。
 
@@ -22,16 +23,16 @@
 ### Mac / Linux
 
 ```bash
-git clone https://github.com/JunCola1017/claude-code-hooks
-cd claude-code-hooks
+git clone https://github.com/JunCola1017/claude-code-power-pack-v2
+cd claude-code-power-pack-v2
 ./install.sh
 ```
 
 ### Windows（Git Bash 必須）
 
 ```powershell
-git clone https://github.com/JunCola1017/claude-code-hooks
-cd claude-code-hooks
+git clone https://github.com/JunCola1017/claude-code-power-pack-v2
+cd claude-code-power-pack-v2
 .\install.ps1
 ```
 
@@ -60,6 +61,16 @@ cd claude-code-hooks
 5. **任意**：`stop-summary` で振り返りの質を上げる
 
 「全部入れる」より「1週間ごとに1つ増やす」ほうが、自分の作業に合うか確認しながら導入できます。
+
+## v1 との関係
+
+| | v1: claude-code-power-pack | v2: claude-code-power-pack-v2（このリポ） |
+|---|---|---|
+| 削減対象 | 言葉の手数（毎回プロンプトを書く） | 判断の手数（毎回承認ボタンを押す） |
+| 仕組み | スラッシュコマンド11個 | hooks 6種類 |
+| 効果 | 指示作成時間を80%削減 | 承認ボタン操作を80%削減 |
+
+両方入れると、`/pp:test` でテスト呼び出し → hook が自動承認 → `/pp:review` で結果評価、という流れが確認ダイアログなしで一気通貫します。
 
 ## 関連記事
 
